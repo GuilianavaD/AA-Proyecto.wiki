@@ -1,10 +1,10 @@
 
 ***
  AA-Proyecto
-
  DESCRIPCIÓN DE LA APLICACIÓN WEB
 
-1.-La página contará con un login de inscripción, un menú, imágenes, información.
+1.-La página contará con un login de inscripción, un menú, imágenes, visión, información, nombre de autores de auto ayuda,
+consejos, recomendaciones, anuncios, contactos.
 
 2.-Esta pensado para las personas que tienen problemas con el Alcohol, o que algún pariente los tenga.
 
