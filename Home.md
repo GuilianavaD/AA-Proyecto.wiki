@@ -1,6 +1,6 @@
 
 ***
- AA-Proyecto
+ (Alcohólicos Anónimos)AA-Proyecto
  DESCRIPCIÓN DE LA APLICACIÓN WEB
 
 1.-La página contará con un login de inscripción, un menú, imágenes, visión, información, nombre de autores de auto ayuda,
